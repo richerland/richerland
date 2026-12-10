@@ -8,6 +8,12 @@
   <img alt="Richerland — Human Operating System" src="./assets/profile.pt.dark.svg" width="100%">
 </picture>
 
+<div align="center">
+
+### [Currículo / CV](https://github.com/richerland/resume) · [PDF](https://github.com/richerland/resume/blob/HEAD/dist/resume-pt-BR.pdf)
+
+</div>
+
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/playground.pt.dark.png">
   <img alt="The Playground — animated Unix terminal: sl, aafire, pipes.sh, cbonsai, nms and sudo stop_learning" src="./assets/playground.pt.dark.gif" width="100%">
