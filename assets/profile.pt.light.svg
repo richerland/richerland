@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 700" width="1120" height="700" role="img" aria-labelledby="title desc"><title id="title">Richerland — Human Operating System</title><desc id="desc">Humano. Curioso por natureza. Construtor por escolha. Inteligência Artificial desde 2012, muito antes do hype.</desc><rect x="1" y="1" width="1118" height="698" rx="13" fill="#f8faf8" stroke="#d1dbd3"/>
+<circle cx="22" cy="23" r="4" fill="none" stroke="#92a89a"/>
+<circle cx="36" cy="23" r="4" fill="none" stroke="#92a89a"/>
+<circle cx="50" cy="23" r="4" fill="none" stroke="#92a89a"/>
+<text x="71" y="28" fill="#626f67" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="400" text-anchor="start" >richerland / README</text>
+<text x="1093" y="28" fill="#626f67" font-family="DejaVu Sans Mono, monospace" font-size="13" font-weight="400" text-anchor="end" >zsh — human@system</text>
+<path d="M1 44L1119 44" stroke="#d1dbd3" fill="none" />
+<text x="27" y="73" font-family="DejaVu Sans Mono,monospace" font-size="15" fill="#326849">eu@richerland.com.br ~ % <tspan fill="#202923">whoami</tspan></text>
+<text x="26" y="123" fill="#202923" font-family="DejaVu Sans, sans-serif" font-size="37" font-weight="600" text-anchor="start" letter-spacing="7">RICHERLAND</text>
+<path d="M28 137L64 137" stroke="#326849" fill="none" stroke-width="2"/>
+<text x="27" y="161" fill="#626f67" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start" >Humano. Curioso por natureza. Construtor por escolha.</text>
+<path d="M26 179L595 179" stroke="#d1dbd3" fill="none" />
+<text x="27" y="205" font-family="DejaVu Sans Mono,monospace" font-size="15" fill="#326849">eu@richerland.com.br ~ % <tspan fill="#202923">system --info</tspan></text>
+<g transform="translate(28 222) scale(0.76)" stroke="#626f67" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 2v6m10-6v6M3 11h18"/></g>
+<text x="57" y="239" fill="#626f67" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="start" >Experiência</text>
+<path d="M176 221L176 244" stroke="#d1dbd3" fill="none" />
+<text x="191" y="239" fill="#202923" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start" >Mais de 25 anos e contando</text>
+<path d="M27 258.5L595 258.5" stroke="#d1dbd3" fill="none" />
+<g transform="translate(28 259) scale(0.76)" stroke="#626f67" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 10 5-10 5L2 8Zm-10 9 10 5 10-5M2 16l10 5 10-5"/></g>
+<text x="57" y="276" fill="#626f67" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="start" >Núcleo</text>
+<path d="M176 258L176 281" stroke="#d1dbd3" fill="none" />
+<text x="191" y="276" fill="#202923" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start" >Tecnologia</text>
+<path d="M27 295.5L595 295.5" stroke="#d1dbd3" fill="none" />
+<g transform="translate(28 296) scale(0.76)" stroke="#626f67" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m16 8-3 5-5 3 3-5Z"/></g>
+<text x="57" y="313" fill="#626f67" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="start" >Força motriz</text>
+<path d="M176 295L176 318" stroke="#d1dbd3" fill="none" />
+<text x="191" y="313" fill="#202923" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start" >Estratégia para avançar</text>
+<path d="M27 332.5L595 332.5" stroke="#d1dbd3" fill="none" />
+<g transform="translate(28 333) scale(0.76)" stroke="#626f67" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v7l-6 9q-1 2 2 2h12q3 0 2-2l-6-9V3M7 15h10"/></g>
+<text x="57" y="350" fill="#626f67" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="start" >Pesquisa</text>
+<path d="M176 332L176 355" stroke="#d1dbd3" fill="none" />
+<text x="191" y="350" fill="#202923" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start" >Inteligência Artificial desde 2012,</text>
+<text x="191" y="370" fill="#202923" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start" >muito antes do hype.</text>
+<path d="M27 379.0L595 379.0" stroke="#d1dbd3" fill="none" />
+<g transform="translate(28 389) scale(0.76)" stroke="#626f67" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-2-15-4 18"/></g>
+<text x="57" y="406" fill="#626f67" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="start" >Stack</text>
+<path d="M176 388L176 411" stroke="#d1dbd3" fill="none" />
+<text x="191" y="406" fill="#202923" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" text-anchor="start" >C++, Java, .NET, Python, Rust…</text>
+<text x="191" y="425" fill="#626f67" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="start" font-style="italic">Além de uma lista de linguagens. Além da sintaxe.</text>
+<text x="191" y="441" fill="#626f67" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" text-anchor="start" font-style="italic">É sobre significado.</text>
+<path d="M27 454L595 454" stroke="#d1dbd3" fill="none" />
+<g transform="translate(28 455) scale(0.76)" stroke="#626f67" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10a8 8 0 0 0-14-5L3 8m0-5v5h5M4 14a8 8 0 0 0 14 5l3-3m0 5v-5h-5"/></g>
+<text x="57" y="472" fill="#626f67" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="start" >Runtime</text>
+<path d="M176 454L176 477" stroke="#d1dbd3" fill="none" />
+<text x="191" y="472" fill="#202923" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start" >Evolução contínua</text>
+<path d="M27 491.5L595 491.5" stroke="#d1dbd3" fill="none" />
+<g transform="translate(28 492) scale(0.76)" stroke="#626f67" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></g>
+<text x="57" y="509" fill="#626f67" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="start" >Propósito</text>
+<path d="M176 491L176 514" stroke="#d1dbd3" fill="none" />
+<text x="191" y="509" fill="#202923" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start" >Criar impacto com significado</text>
+<path d="M27 528.5L595 528.5" stroke="#d1dbd3" fill="none" />
+<g transform="translate(28 529) scale(0.76)" stroke="#626f67" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12c-4-8-10-6-10 0s6 8 10 0 10-8 10 0-6 8-10 0Z"/></g>
+<text x="57" y="546" fill="#626f67" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" text-anchor="start" >Status</text>
+<path d="M176 528L176 551" stroke="#d1dbd3" fill="none" />
+<text x="191" y="546" fill="#202923" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" text-anchor="start" >Sempre em construção. Sempre evoluindo.</text>
+<path d="M617 61L617 555" stroke="#d1dbd3" fill="none" />
+<text x="642" y="73" font-family="DejaVu Sans Mono,monospace" font-size="15" fill="#326849">eu@richerland.com.br ~ % <tspan fill="#202923">mind --graph</tspan></text>
+<circle cx="866" cy="308" r="171" fill="none" stroke="#d1dbd3" stroke-dasharray="3 5"/><circle cx="866" cy="308" r="83" fill="none" stroke="#92a89a" stroke-dasharray="2 5"/>
+<path d="M866 308L866 137" stroke="#92a89a" fill="none" />
+<path d="M866 137L1014 222" stroke="#92a89a" fill="none" />
+<path d="M866 137L1014 394" stroke="#d1dbd3" fill="none" stroke-dasharray="3 6"/>
+<path d="M866 308L1014 222" stroke="#92a89a" fill="none" />
+<path d="M1014 222L1014 394" stroke="#92a89a" fill="none" />
+<path d="M1014 222L866 479" stroke="#d1dbd3" fill="none" stroke-dasharray="3 6"/>
+<path d="M866 308L1014 394" stroke="#92a89a" fill="none" />
+<path d="M1014 394L866 479" stroke="#92a89a" fill="none" />
+<path d="M1014 394L718 394" stroke="#d1dbd3" fill="none" stroke-dasharray="3 6"/>
+<path d="M866 308L866 479" stroke="#92a89a" fill="none" />
+<path d="M866 479L718 394" stroke="#92a89a" fill="none" />
+<path d="M866 479L718 222" stroke="#d1dbd3" fill="none" stroke-dasharray="3 6"/>
+<path d="M866 308L718 394" stroke="#92a89a" fill="none" />
+<path d="M718 394L718 222" stroke="#92a89a" fill="none" />
+<path d="M718 394L866 137" stroke="#d1dbd3" fill="none" stroke-dasharray="3 6"/>
+<path d="M866 308L718 222" stroke="#92a89a" fill="none" />
+<path d="M718 222L866 137" stroke="#92a89a" fill="none" />
+<path d="M718 222L1014 222" stroke="#d1dbd3" fill="none" stroke-dasharray="3 6"/>
+<circle cx="866" cy="308" r="72" fill="#eef4ef" stroke="#326849" stroke-width="1.4"/>
+<g transform="translate(853 265) scale(1.08)" stroke="#326849" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 10 5-10 5L2 8Zm-10 9 10 5 10-5M2 16l10 5 10-5"/></g>
+<text x="866" y="315" fill="#202923" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="600" text-anchor="middle" >TECNOLOGIA</text>
+<text x="866" y="336" fill="#626f67" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="middle" >Meu núcleo</text>
+<circle cx="866" cy="137" r="55" fill="#f6f9f6" stroke="#92a89a"/>
+<g transform="translate(856 104) scale(0.84)" stroke="#326849" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m16 8-3 5-5 3 3-5Z"/></g>
+<text x="866" y="140" fill="#202923" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="500" text-anchor="middle" >Estratégia</text>
+<text x="866" y="157" fill="#626f67" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="400" text-anchor="middle" >Direção</text>
+<circle cx="1014" cy="222" r="55" fill="#f6f9f6" stroke="#92a89a"/>
+<g transform="translate(1004 189) scale(0.84)" stroke="#326849" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5C10 0 4 3 5 7c-5 1-5 7-1 8-1 4 4 7 8 4V5Zm0 0c2-5 8-2 7 2 5 1 5 7 1 8 1 4-4 7-8 4M5 7l3 2m-4 6 4-1m11-7-3 2m4 6-4-1"/></g>
+<text x="1014" y="225" fill="#202923" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="500" text-anchor="middle" >Inteligência</text>
+<text x="1014" y="242" fill="#626f67" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="400" text-anchor="middle" >Compreensão</text>
+<circle cx="1014" cy="394" r="55" fill="#f6f9f6" stroke="#92a89a"/>
+<g transform="translate(1004 361) scale(0.84)" stroke="#326849" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="3"/><path d="M6 21v-3a6 6 0 0 1 12 0v3M4 5a3 3 0 0 0 0 6m16-6a3 3 0 0 1 0 6M2 18v-2a4 4 0 0 1 3-4m14 0a4 4 0 0 1 3 4v2"/></g>
+<text x="1014" y="397" fill="#202923" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="500" text-anchor="middle" >Liderança</text>
+<text x="1014" y="414" fill="#626f67" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="400" text-anchor="middle" >Amplificação</text>
+<circle cx="866" cy="479" r="55" fill="#f6f9f6" stroke="#92a89a"/>
+<g transform="translate(856 446) scale(0.84)" stroke="#326849" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-2-15-4 18"/></g>
+<text x="866" y="482" fill="#202923" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="500" text-anchor="middle" >Engenharia</text>
+<text x="866" y="499" fill="#626f67" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="400" text-anchor="middle" >Criação</text>
+<circle cx="718" cy="394" r="55" fill="#f6f9f6" stroke="#92a89a"/>
+<g transform="translate(708 361) scale(0.84)" stroke="#326849" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M8 15a7 7 0 1 1 8 0c-2 1-2 3-2 4h-4c0-1 0-3-2-4Zm2 7h4"/></g>
+<text x="718" y="397" fill="#202923" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="500" text-anchor="middle" >Inovação</text>
+<text x="718" y="414" fill="#626f67" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="400" text-anchor="middle" >Evolução</text>
+<circle cx="718" cy="222" r="55" fill="#f6f9f6" stroke="#92a89a"/>
+<g transform="translate(708 189) scale(0.84)" stroke="#326849" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20C1 7 12 3 21 3c0 13-7 19-17 17Zm0 0L17 7"/></g>
+<text x="718" y="225" fill="#202923" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="500" text-anchor="middle" >Filosofia</text>
+<text x="718" y="242" fill="#626f67" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="400" text-anchor="middle" >Significado</text>
+<text x="866" y="550" fill="#626f67" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" text-anchor="middle" font-style="italic">Tudo começa com uma conexão.</text>
+<path d="M27 568L1093 568" stroke="#d1dbd3" fill="none" />
+<text x="27" y="592" font-family="DejaVu Sans Mono,monospace" font-size="15" fill="#326849">eu@richerland.com.br ~ % <tspan fill="#202923">cat manifesto.md</tspan></text>
+<path d="M29 605L29 675" stroke="#326849" fill="none" stroke-width="2"/>
+<text x="45" y="620" fill="#202923" font-family="DejaVu Sans,sans-serif" font-size="15"><tspan font-weight="600">Tecnologia</tspan> é meu núcleo.</text>
+<text x="580" y="620" fill="#202923" font-family="DejaVu Sans,sans-serif" font-size="15"><tspan font-weight="600">Estratégia</tspan> é a força que me impulsiona.</text>
+<text x="45" y="644" fill="#202923" font-family="DejaVu Sans,sans-serif" font-size="15"><tspan font-weight="600">Inteligência</tspan> é como navego pela complexidade.</text>
+<text x="580" y="644" fill="#202923" font-family="DejaVu Sans,sans-serif" font-size="15"><tspan font-weight="600">Liderança</tspan> é como amplifico meu impacto.</text>
+<text x="45" y="668" fill="#202923" font-family="DejaVu Sans,sans-serif" font-size="15"><tspan font-weight="600">Curiosidade</tspan> é por que nunca paro.</text>
+<text x="580" y="668" fill="#202923" font-family="DejaVu Sans,sans-serif" font-size="15"><tspan font-weight="600">Significado</tspan> é o que conecta tudo.</text>
+</svg>
